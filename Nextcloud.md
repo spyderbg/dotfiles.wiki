@@ -33,7 +33,7 @@ sudo docker run -d -p 8888:80 \
 nextcloud:production
 ```
 
-[nextcloud.marxmanstudio.com](nextcloud.marxmanstudio.com)
+[nextcloud.marxmanstudio.com](http://nextcloud.marxmanstudio.com)
 
 
 http://82.103.77.45
