@@ -18,13 +18,14 @@ nextcloud/all-in-one:latest
 ```
 
 ### other commands
+```
 docker volume create ^
 --driver local ^
 --name nextcloud_aio_nextcloud_datadir ^
 -o device="/host_mnt/e/your/data/path" ^
 -o type="none" ^
 -o o="bind"
-
+```
 
 sudo docker run -d -p 8888:80 \
 --name nextcloud \
