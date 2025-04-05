@@ -36,7 +36,7 @@ nextcloud:production
 [nextcloud.marxmanstudio.com](http://nextcloud.marxmanstudio.com)
 
 
-http://82.103.77.45
+[marxmanstudio.com](http://82.103.77.45)
 
 
 trusted_domains
