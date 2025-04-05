@@ -27,10 +27,11 @@ docker volume create ^
 -o o="bind"
 ```
 
+```
 sudo docker run -d -p 8888:80 \
 --name nextcloud \
 nextcloud:production
-
+```
 
 nextcloud.marxmanstudio.com
 
