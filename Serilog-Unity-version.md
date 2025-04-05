@@ -1,4 +1,7 @@
 ## C# macros
+
 DURABLE
+
 ATOMIC_APPEND
+
 SQLITE_NATIVE_LIB
